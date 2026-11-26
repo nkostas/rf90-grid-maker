@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application' version '8.13.2'
+}
+
+android {
+    namespace 'gr.rf90.qualifier'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'gr.rf90.qualifier'
+        minSdk 24
+        targetSdk 35
+        versionCode 10
+        versionName '1.9'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
